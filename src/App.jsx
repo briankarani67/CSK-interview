@@ -7,31 +7,31 @@ function App() {
       id: 1,
       day: 'Monday',
       event: 'Web Development Workshop',
-      description: 'Learn modern web development techniques with React, Node.js, and the latest frontend frameworks. Build responsive, scalable web applications from scratch.'
+      description: 'Learn modern web development techniques with React.'
     },
     {
       id: 2,
       day: 'Tuesday',
       event: 'Machine Learning & AI Summit',
-      description: 'Explore the future of artificial intelligence and machine learning. Discover cutting-edge algorithms, neural networks, and practical AI applications in real-world scenarios.'
+      description: 'Explore the future of artificial intelligence '
     },
     {
       id: 3,
       day: 'Wednesday',
       event: 'Mobile App Development Bootcamp',
-      description: 'Master cross-platform mobile development with React Native and Flutter. Build stunning iOS and Android apps with a single codebase.'
+      description: 'Master cross-platform mobile development .'
     },
     {
       id: 4,
       day: 'Thursday',
       event: 'UI/UX Design Masterclass',
-      description: 'Transform your design skills with hands-on UI/UX principles. Learn user research, wireframing, prototyping, and creating delightful user experiences.'
+      description: 'Transform your design skills '
     },
     {
       id: 5,
       day: 'Friday',
       event: 'Cloud Computing & DevOps',
-      description: 'Dive into cloud infrastructure, containerization, and CI/CD pipelines. Learn AWS, Docker, Kubernetes, and modern deployment strategies.'
+      description: 'Dive into cloud infrastructure'
     }
   ]
 
